@@ -19,15 +19,23 @@ WHAT YOU NEED
 
 WHAT YOU GET (two zips)
   Unity_VR_Mod_Kit.zip  - for CLAUDE (upload it in the chat). Small enough to upload.
-    START_HERE.txt ............... this file (for you)
-    1_FIRST_MESSAGE.txt .......... the message you paste into Claude to start (fill in the blanks)
-    2_CLAUDE_GUIDE.md ............ the full method, for Claude
-    3_FEATURE_CHECKLIST.md ....... everything a mod can have - tick what you want
-    4_TROUBLESHOOTING.md ......... problems seen before and how they were fixed
-    Request_Builder.html ......... open in your browser: tick features, it writes your request for you
-    reference_mods/ .............. full source code of 15 finished VR mods (Claude copies from these)
-    tools/ ....................... small programs Claude uses to look inside the game's code
-    build_refs/ .................. the VR bridge DLLs + BepInEx files Claude compiles against
+    - START_HERE.txt ............... this file (for you)
+    
+    - 1_FIRST_MESSAGE.txt .......... the message you paste into Claude to start (fill in the blanks)
+    
+    - 2_CLAUDE_GUIDE.md ............ the full method, for Claude
+    
+    - 3_FEATURE_CHECKLIST.md ....... everything a mod can have - tick what you want
+    
+    - 4_TROUBLESHOOTING.md ......... problems seen before and how they were fixed
+    
+    - Request_Builder.html ......... open in your browser: tick features, it writes your request for you
+    
+    - reference_mods/ .............. full source code of 15 finished VR mods (Claude copies from these)
+    
+    - tools/ ....................... small programs Claude uses to look inside the game's code
+    
+    - build_refs/ .................. the VR bridge DLLs + BepInEx files Claude compiles against
 
   Unity_VR_Runtime.zip  - for YOUR PC (don't upload): BepInEx mod loaders + VR bridge DLLs
        BepInEx_win_x64_5.4.23.5 ........ for 64-bit Mono games
